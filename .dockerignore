@@ -1,0 +1,11 @@
+.git
+*.pdf
+paper/*.png
+omp_2/build
+**/*.so
+**/__pycache__
+**/*.pyc
+zombi_kernel*.c
+omp_2/zombi_kernel2.c
+Dockerfile
+.dockerignore
